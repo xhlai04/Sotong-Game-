@@ -1,3 +1,7 @@
+## Sotong Game
+
+Developed an interactive “Referee Unit” as part of EE2028 coursework, a module focused on microcontroller programming and hardware interfacing.
+
 Core features:
 - Double press on Push Button to switch gamemodes between Catch and Run with Red Light, Green Light
 - Red Light: Board detect movements and game is over if there is movement deteceted
